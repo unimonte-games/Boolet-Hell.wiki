@@ -1,0 +1,1 @@
+Aqui estará a wiki do jogo, contendo a história, concepts e e outras coisas sobre ele

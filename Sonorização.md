@@ -1,1 +1,1 @@
-Sonorização do jogo
+A Sonorização vai ter o objetivo de familiarizar o jogador com o tema do jogo, a música vai ajudar o jogo a se tornar mais divertido e sincronizando ambos jogadores e gameplay, tornando os momentos intensos e alegres

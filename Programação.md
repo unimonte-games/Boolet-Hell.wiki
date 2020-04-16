@@ -1,0 +1,1 @@
+Gameplay modular ou fluída, podendo ser modificada rápida e facilmente permitindo que o jogo posso ser o que o jogador quiser

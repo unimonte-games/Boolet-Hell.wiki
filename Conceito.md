@@ -1,17 +1,17 @@
-Resumo do jogo: Jogo no estilo bullet hell para console, no qual o jogador terá que recuperar todas as almas que podendo alternar entre os planos do limbo e o do inferno e podendo usar armas.
+**Resumo do jogo:** Jogo no estilo bullet hell para console, no qual o jogador terá que recuperar todas as almas que podendo alternar entre os planos do limbo e o do inferno e podendo usar armas.
 
-Personagens: 
-Carls é o um humano que recebeu a missão de recuperar as almas perdidas da Morte.
+**Personagens:** 
+_Carls_ é o um humano que recebeu a missão de recuperar as almas perdidas da Morte.
 
-Habilidades: Possui armas para se defender dos demônios e pode alterar entre o plano do inferno e do limbo.
+**Habilidades:**Possui armas para se defender dos demônios e pode alterar entre o plano do inferno e do limbo.
 
-Ações que o personagem pode executar: Ele pode andar, atirar e alternar entre os planos.
+**Ações que o personagem pode executar:** Ele pode andar, atirar e alternar entre os planos.
 
 -------------------------------------------------------------------------------------------
 
-A Morte é um ser do limbo que tem direito sobre as almas dos seres humanos que morrem e para recuperar as almas perdidas, ela pede ajuda para o Carls
+_A Morte_ é um ser do limbo que tem direito sobre as almas dos seres humanos que morrem e para recuperar as almas perdidas, ela pede ajuda para o Carls
 
-Habilidades: A Morte será um NPC então suas habilidades não serão usadas.
+**Habilidades:** A Morte será um NPC então suas habilidades não serão usadas.
 
-Ações que o personagem pode executar: A Morte pode andar, conversar com o Carls e mostrar para ele como alternar entre os planos.
+**Ações que o personagem pode executar:** A Morte pode andar, conversar com o Carls e mostrar para ele como alternar entre os planos.
 

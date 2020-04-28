@@ -7,6 +7,8 @@ Habilidades: Possui armas para se defender dos demônios e pode alterar entre o 
 
 Ações que o personagem pode executar: Ele pode andar, atirar e alternar entre os planos.
 
+-------------------------------------------------------------------------------------------
+
 A Morte é um ser do limbo que tem direito sobre as almas dos seres humanos que morrem e para recuperar as almas perdidas, ela pede ajuda para o Carls
 
 Habilidades: A Morte será um NPC então suas habilidades não serão usadas.

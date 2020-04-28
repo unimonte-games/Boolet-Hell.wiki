@@ -1,1 +1,0 @@
-Jogo no estilo bullet hell para console, no qual o jogador terá que recuperar todas as almas que podendo alternar entre os planos do limbo e o do inferno e podendo usar armas.

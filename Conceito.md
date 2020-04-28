@@ -3,7 +3,7 @@
 **Personagens:** 
 _Carls_ é o um humano que recebeu a missão de recuperar as almas perdidas da Morte.
 
-**Habilidades:**Possui armas para se defender dos demônios e pode alterar entre o plano do inferno e do limbo.
+**Habilidades:** Possui armas para se defender dos demônios e pode alterar entre o plano do inferno e do limbo.
 
 **Ações que o personagem pode executar:** Ele pode andar, atirar e alternar entre os planos.
 

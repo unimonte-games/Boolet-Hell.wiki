@@ -3,11 +3,11 @@ Você não deveria estar aqui ainda, nenhum de vocês deveria, creio que alguém
 
 Carls fica confuso e pensa “mas por que eu?”
 
-Eu não sei como fazer isso, eu só sou um cara normal...
+- Eu não sei como fazer isso, eu só sou um cara normal...
 
 A Morte olha para Carls, estala seus dedos, assim dado todos os recursos que ele precisaria para ajudá-la.
 
-Espero que isso resolva, em troca da sua ajuda, lhe concederei um favor.
+- Espero que isso resolva, em troca da sua ajuda, lhe concederei um favor.
 
 
 Carls então aceita ajudar a morte e parte em sua jornada para salvar as almas perdidas.

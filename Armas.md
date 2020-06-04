@@ -1,3 +1,7 @@
+*_ Dentro do jogo, o jogador ganha as armas da Morte para se defender e ajudá-la a recuperar as almas perdidas._
+
+
+
 **Pistol**
 
 ![](https://cdn.discordapp.com/attachments/694200708571857016/710261721268224081/unknown.png)

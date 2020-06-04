@@ -1,4 +1,4 @@
-_Dentro do jogo, o jogador ganha as armas da Morte para se defender e ajudá-la a recuperar as almas perdidas_
+_Dentro do jogo, o jogador ganha as armas da Morte para se defender e ajudá-la a recuperar as almas perdidas_.
 
 
 

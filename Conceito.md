@@ -4,7 +4,7 @@
 **Resumo do jogo:** Jogo no estilo bullet hell para console, no qual o jogador terá que recuperar todas as almas que podendo alternar entre os planos do limbo e o do inferno e podendo usar armas.
 
 **Personagens:** 
-_Carls_ é o um humano que recebeu a missão de recuperar as alm,,,as perdidas da Morte.
+_Carls_ é o um humano que recebeu a missão de recuperar as almas perdidas da Morte.
 
 **Habilidades:** Possui armas para se defender dos demônios e pode alterar entre o plano do inferno e do limbo.
 

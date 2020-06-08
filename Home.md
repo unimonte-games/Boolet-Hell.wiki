@@ -1,1 +1,1 @@
-Welcome to the Boolet-Hell wiki!
+Bem vindo a wiki do Boolet Hell!!! :)

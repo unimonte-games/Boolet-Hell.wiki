@@ -17,3 +17,11 @@ _A Morte_ é um ser do limbo que tem direito sobre as almas dos seres humanos qu
 
 ----------------------------------------------------------------------------------------------
 
+**Status dos Monstros:**
+
+![](https://cdn.discordapp.com/attachments/694200708571857016/708027648613286049/unknown.png)
+------------------------------------------------------------------------------------------------
+
+**Status das Armas:**
+
+![](https://cdn.discordapp.com/attachments/694200708571857016/708032643786342490/unknown.png)

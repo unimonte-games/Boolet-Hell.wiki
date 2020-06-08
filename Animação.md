@@ -12,3 +12,8 @@ Esqueleto
 
 [![esqueleto](http://img.youtube.com/vi/Zs_ZCRHUxSA/0.jpg)](http://www.youtube.com/watch?v=Zs_ZCRHUxSA "Esqueleto")
 ----------------------------------------------------------------------------------------------------------------------
+
+Pistol
+
+[![pistol](http://img.youtube.com/vi/EGiOI-ecUkE/0.jpg)](http://www.youtube.com/watch?v=EGiOI-ecUkE "Pistol")
+-----------------------------------------------------------------------------------------------------------------------

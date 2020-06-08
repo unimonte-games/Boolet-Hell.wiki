@@ -15,3 +15,6 @@ _Carls_ é o um humano que recebeu a missão de recuperar as almas perdidas da M
 _A Morte_ é um ser do limbo que tem direito sobre as almas dos seres humanos que morrem e para recuperar as almas perdidas, ela pede ajuda para o Carls
 **Ações que o personagem pode executar:** A Morte pode andar, conversar com o Carls e mostrar para ele como alternar entre os planos.
 
+----------------------------------------------------------------------------------------------
+
+

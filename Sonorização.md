@@ -1,1 +1,1 @@
-A Sonorização vai ter o objetivo de familiarizar o jogador com o tema do jogo, a música vai ajudar o jogo a se tornar mais divertido e sincronizando ambos jogadores e gameplay, tornando os momentos intensos e alegres
+[![aparicao](http://img.youtube.com/vi/Y3hFy_EyoEo/0.jpg)](http://www.youtube.com/watch?v=Y3hFy_EyoEo "Aparições")

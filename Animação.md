@@ -17,3 +17,8 @@ Pistol
 
 [![pistol](http://img.youtube.com/vi/EGiOI-ecUkE/0.jpg)](http://www.youtube.com/watch?v=EGiOI-ecUkE "Pistol")
 -----------------------------------------------------------------------------------------------------------------------
+
+Shotgun
+
+[![Shotgun](http://img.youtube.com/vi/AKldTdeU2ec/0.jpg)](http://www.youtube.com/watch?v=AKldTdeU2ec "Shotgun")
+----------------------------------------------------------------------------------------------------------------------

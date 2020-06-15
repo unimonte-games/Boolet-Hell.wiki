@@ -49,3 +49,10 @@
 **Portão**
 
 ![](https://cdn.discordapp.com/attachments/490584871035469825/722177046637183066/porta.jpg)
+
+**Morte**
+
+![](https://cdn.discordapp.com/attachments/490584871035469825/722187789419937853/morte.jpg)
+
+
+![](https://cdn.discordapp.com/attachments/490584871035469825/722187819191238706/morte2.jpg)

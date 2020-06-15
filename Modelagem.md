@@ -29,3 +29,15 @@
 **Carls**
 
 ![](https://cdn.discordapp.com/attachments/490584871035469825/719678882441330768/unknown.png)
+
+**Pedras do solo**
+
+![](https://cdn.discordapp.com/attachments/694200708571857016/707950197833203772/unknown.png)
+
+**Parede**
+
+![](https://cdn.discordapp.com/attachments/490584871035469825/722162776121802873/parede.jpg)
+
+**Coluna**
+
+![](https://cdn.discordapp.com/attachments/490584871035469825/722162770082136634/coluna.jpg)

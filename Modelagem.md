@@ -41,3 +41,11 @@
 **Coluna**
 
 ![](https://cdn.discordapp.com/attachments/490584871035469825/722162770082136634/coluna.jpg)
+
+**Arco**
+
+![](https://cdn.discordapp.com/attachments/490584871035469825/722177167684927638/Arco.jpg)
+
+**Portão**
+
+![](https://cdn.discordapp.com/attachments/490584871035469825/722177046637183066/porta.jpg)
